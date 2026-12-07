@@ -27,5 +27,5 @@ Here is a screen shoot of the dialog with highlighted `checkbox`:
 ![Gnome Screenshot](/images/Title_and_Command.jpg)
 
 For more information on what this means, please read the explanation
-regarding [Shell logins](/support/faq/#shell_login) especially if you
+regarding [Shell logins](/support/faq/#shell-login) especially if you
 are in doubt, or advised by other sites to not use it.

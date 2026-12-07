@@ -59,7 +59,7 @@ To avoid this either remove/comment the alias and/or escape the '.' to bypass th
 
 The latest RVM HEAD properly escapes the sourcing '.' so this should no longer be an issue. Update (rvm get head) if you see this issue related to RVM scripts.
 
-## zsh + iTerm
+## zsh + iTerm {#zsh-iterm}
 
 Open iTerm Preferences **Command+,**
 

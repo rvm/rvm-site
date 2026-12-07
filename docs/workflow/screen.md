@@ -10,4 +10,4 @@ RVM should work out of the box with screen as long as you have your profiles con
 shell -${SHELL}
 ```
 
-Read the explanation of what [Shell login](/support/faq/#shell_login) means if in doubt or advised by other sites to not use it.
+Read the explanation of what [Shell login](/support/faq/#shell-login) means if in doubt or advised by other sites to not use it.

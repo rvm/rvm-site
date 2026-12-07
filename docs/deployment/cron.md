@@ -12,7 +12,7 @@ RVM allows few easy ways to integrate with cron
 4. [Loading and using RVM in shell scripts.](/workflow/scripting/)
 
 <a name="direct"></a>
-## Direct calling RVM generated wrappers
+## Direct calling RVM generated wrappers {#direct}
 
 For every installed ruby and created gemset RVM creates wrappers for
 basic command line tools like `gem`, `rake`, `ruby`. You can find them
@@ -39,7 +39,7 @@ then you can use the aliased path:
 
 
 <a name="environment"></a>
-## Loading RVM environment files in shell scripts
+## Loading RVM environment files in shell scripts {#environment}
 
 For every installed ruby and created gemset RVM creates environment
 files. You can find them by running:

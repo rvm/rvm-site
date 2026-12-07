@@ -24,7 +24,7 @@ Here we will explore common issues and their resolutions.
 - Ensure your files do not contain "&& return".
 - Be sure to be using either Bash or Zsh. RVM is untested, at best, in other shells.
 
-## Multi-User Installs - Using the sudo command
+## Multi-User Installs - Using the sudo command {#sudo}
 
 The installation process is similar for both installation methods, however, when installing a multi-user configuration, **do not run the installer directly *as/from* the 'root' account!** Always use the sudo command from a non-privileged user account. This is due to variables that are different between root's environment and a user's that aren't affected by an EUID change, as well as code checks in the install itself. In addition, using sudo will not load the /etc/profile.d/rvm.sh, which exists for current installs, and as such will not load RVM. You can prove this to yourself by executing:
 

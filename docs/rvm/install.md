@@ -78,7 +78,7 @@ rvm_ignore_dotfiles=yes, or opt out permanently by setting this in your rvmrc.
 
 ---
 <a name="explained"></a>
-## Installation explained
+## Installation explained {#explained}
 
 There are three different ways to install and configure RVM.
 

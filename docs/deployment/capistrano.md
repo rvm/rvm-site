@@ -31,7 +31,7 @@ paths.
 
 4. Use the sshd `PermitUserEnvironment` option to permit configuration via the `$HOME/.ssh/environment` file. *Unfortunately this is not yet documented.*
 
-## Use the rvm-capistrano gem
+## Use the rvm-capistrano gem {#gem}
 
 Please refer to the [gem](https://github.com/rvm/rvm-capistrano).
 Note that in this configuration RVM **will not**
@@ -39,7 +39,7 @@ be automatically loaded as a shell function, although the executable will be ava
 in the `PATH`. For the differences between the situations, please see
 [scripting](/workflow/scripting/).
 
-## Use the built-in capistrano plugin (outdated)
+## Use the built-in capistrano plugin (outdated) {#native-plugin}
 
 RVM >= 1.0.1 includes a built-in plugin (*not* a gem) for capistrano
 support.  This configuration is nearly identical to the
@@ -68,7 +68,7 @@ either your `Capfile` or `deploy.rb`:
 set :rvm_type, :user  # Literal ":user"
 ```
 
-## Use the Capistrano :default_environment setting (hardcore)
+## Use the Capistrano :default_environment setting (hardcore) {#environment}
 
 For this option, add the following line in your `deploy.rb` file, adjusting to your particular rvm ruby of course:
 

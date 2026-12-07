@@ -118,6 +118,8 @@ to your app's main file (before the "require" calls). You won't be able to load 
   /usr/bin/env GEM_PATH=* GEM_HOME=* PATH=* passenger-status
   ```
 
+<a id="old_setup_load_paths"></a>
+
 This is config/setup_load_paths.rb for RVM versions bellow 1.12.0.
 
 ```ruby

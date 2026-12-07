@@ -48,7 +48,7 @@ rvm_archflags="-arch i386"
 
 More examples may be found in ~/.rvm/examples/rvmrc.
 
-## Project (project_directory/.rvmrc)
+## Project (project_directory/.rvmrc) {#project}
 
 The project .rvmrc file is different than the system & user. System & user rvmrc files are meant for altering the settings and behavior of RVM as a whole. The project rvmrc files are intended to be used to setup your project's ruby environment when you switch to the project root directory.
 

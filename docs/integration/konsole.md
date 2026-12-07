@@ -21,5 +21,5 @@ $ /bin/bash --login
 ![Gnome Screenshot](/images/konsole-integration.jpg)
 
 For more information on what this means, please read the explanation regarding
-[Shell logins](/support/faq/#shell_login)
+[Shell logins](/support/faq/#shell-login)
 especially if you are in doubt, or advised by other sites to not use it.

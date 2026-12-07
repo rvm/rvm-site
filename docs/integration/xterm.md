@@ -10,4 +10,4 @@ Multi-user RVM creates a script in /etc/profile.d, which is being sourced on sta
 
 For RVM to work properly, you have to set 'xterm*loginShell: true' in your $HOME/.Xdefaults file and execute 'xrdb $HOME/.Xdefaults', or execute 'xterm -ls' which makes xterm launch as a login shell.
 
-Read the explanation of what [Shell login](/support/faq/#shell_login) means if in doubt or advised by other sites to not use it.
+Read the explanation of what [Shell login](/support/faq/#shell-login) means if in doubt or advised by other sites to not use it.
