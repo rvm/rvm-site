@@ -1,0 +1,31 @@
+news:
+  label: news
+  permalink: /news
+
+releases:
+  label: releases
+  permalink: /releases
+
+rvm1:
+  label: rvm1
+  permalink: /rvm1
+
+rvm1-ansible:
+  label: rvm1-ansible
+  permalink: /rvm1-ansible
+
+rvm2:
+  label: rvm2
+  permalink: /rvm2
+
+site:
+  label: site
+  permalink: /site
+
+sponsorship:
+  label: sponsorship
+  permalink: /sponsorship
+
+funding:
+  label: funding
+  permalink: /funding

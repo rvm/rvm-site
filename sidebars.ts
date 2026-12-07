@@ -5,7 +5,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'RVM',
-      link: {type: 'doc', id: 'rvm/install'},
+      link: {type: 'generated-index', slug: '/rvm'},
       items: [
         'rvm/install',
         'rvm/basics',
@@ -25,6 +25,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Interpreters',
+      link: {type: 'generated-index', slug: '/interpreters'},
       items: [
         'interpreters/ruby',
         'interpreters/jruby',
@@ -39,7 +40,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Rubies',
-      link: {type: 'doc', id: 'rubies/installing'},
+      link: {type: 'generated-index', slug: '/rubies'},
       items: [
         'rubies/installing',
         'rubies/default',
@@ -59,7 +60,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Gemsets',
-      link: {type: 'doc', id: 'gemsets/basics'},
+      link: {type: 'generated-index', slug: '/gemsets'},
       items: [
         'gemsets/basics',
         'gemsets/creating',
@@ -78,6 +79,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Set Actions',
+      link: {type: 'generated-index', slug: '/set'},
       items: [
         'set/do',
         'set/tests',
@@ -87,6 +89,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Workflow',
+      link: {type: 'generated-index', slug: '/workflow'},
       items: [
         'workflow/projects',
         'workflow/rvmrc',
@@ -105,6 +108,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Deployment',
+      link: {type: 'generated-index', slug: '/deployment'},
       items: [
         'deployment/passenger',
         'deployment/passenger3',
@@ -118,7 +122,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Integration',
-      link: {type: 'doc', id: 'integration/bundler'},
+      link: {type: 'generated-index', slug: '/integration'},
       items: [
         'integration/bundler',
         'integration/databases',
@@ -166,6 +170,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'QA',
+      link: {type: 'generated-index', slug: '/qa'},
       items: [
         'qa/software_testing',
       ],
@@ -173,6 +178,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Development',
+      link: {type: 'generated-index', slug: '/development'},
       items: [
         'development/contributing',
         'development/debugging',
@@ -183,6 +189,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Credits',
+      link: {type: 'generated-index', slug: '/credits'},
       items: [
         'credits/thanks',
         'credits/donations',

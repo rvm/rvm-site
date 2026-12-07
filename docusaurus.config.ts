@@ -1,6 +1,7 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import redirects from './redirects.json';
 
 const config: Config = {
   title: 'RVM',
@@ -13,7 +14,8 @@ const config: Config = {
   organizationName: 'rvm',
   projectName: 'rvm-site',
 
-  onBrokenLinks: 'warn',
+  onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
 
   markdown: {
     format: 'md',
@@ -23,6 +25,17 @@ const config: Config = {
     defaultLocale: 'en',
     locales: ['en'],
   },
+
+  plugins: [
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        redirects: redirects
+          .filter(({from}) => !from.endsWith('.xml'))
+          .map(({from, to}) => ({from, to})),
+      },
+    ],
+  ],
 
   presets: [
     [
