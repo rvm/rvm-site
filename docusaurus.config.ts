@@ -86,20 +86,22 @@ const config: Config = {
     navbar: {
       title: 'RVM',
       logo: {
-        alt: 'RVM Logo',
-        src: 'images/logo.png',
+        alt: 'RVM',
+        src: 'images/rvm-diamond.svg',
+        srcDark: 'images/rvm-diamond-white.svg',
       },
       items: [
         {
           type: 'docSidebar',
           sidebarId: 'docs',
-          position: 'left',
-          label: 'Documentation',
+          position: 'right',
+          label: 'Docs',
         },
-        {to: '/blog', label: 'Blog', position: 'left'},
+        {to: '/blog', label: 'Blog', position: 'right'},
+        {to: '/credits/thanks', label: 'Team', position: 'right'},
         {
           href: 'https://github.com/rvm/rvm',
-          label: 'GitHub',
+          label: 'Source',
           position: 'right',
         },
       ],
