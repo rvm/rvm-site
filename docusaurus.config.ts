@@ -37,6 +37,20 @@ const config: Config = {
     ],
   ],
 
+  themes: [
+    [
+      '@easyops-cn/docusaurus-search-local',
+      {
+        hashed: true,
+        language: ['en'],
+        indexBlog: true,
+        docsRouteBasePath: '/',
+        highlightSearchTermsOnTargetPage: true,
+        explicitSearchResultPath: true,
+      },
+    ],
+  ],
+
   presets: [
     [
       'classic',
@@ -68,11 +82,6 @@ const config: Config = {
     image: 'images/logo.png',
     colorMode: {
       respectPrefersColorScheme: true,
-    },
-    algolia: {
-      appId: 'BH4D9OD16A',
-      apiKey: '511953e6f628103639db56a6f0f96977',
-      indexName: 'rvm',
     },
     navbar: {
       title: 'RVM',
