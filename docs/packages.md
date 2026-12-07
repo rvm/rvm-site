@@ -1,5 +1,6 @@
 ---
 title: "Please use 'rvm autolibs enable'"
+sidebar_label: Packages
 ---
 
 # RVM Packages

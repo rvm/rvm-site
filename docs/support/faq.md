@@ -4,10 +4,10 @@
 
 To report bugs against RVM, please go to https://github.com/rvm/rvm/issues/ and open an Issue there. **READ ALL EXISTING REPORTS!** Sometimes the problem is already under investigation or has already been solved. Opening a new one for the same issue is a waste of time and resources and may cause your report to be summarily closed. Please use https://gist.github.com to store and file supplementary evidence related to the bug report. Include the returned https (not git) URL in your report. Please provide
 
-A. The output from `rvm info`
-B. If you are using gemsets, the output from `gem list -dl`
-C. All commands run, any errors / output, and contents of logfiles RVM tells you to look in.
-D. The complete output of the following trace / debugging command. `set -x ; rvm --trace your_commands_here ; set +x` to give us maximum information to work with. These must accompany your Issue / Bug report in order for us to be able to assist you.
+- A. The output from `rvm info`
+- B. If you are using gemsets, the output from `gem list -dl`
+- C. All commands run, any errors / output, and contents of logfiles RVM tells you to look in.
+- D. The complete output of the following trace / debugging command. `set -x ; rvm --trace your_commands_here ; set +x` to give us maximum information to work with. These must accompany your Issue / Bug report in order for us to be able to assist you.
 
 ## What shell login means ('bash -l') {#shell-login}
 
