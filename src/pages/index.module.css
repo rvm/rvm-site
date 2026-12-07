@@ -1,46 +1,148 @@
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
+.hero {
   position: relative;
-  overflow: hidden;
+  min-height: 34rem;
+  padding: 11rem 1rem 6rem;
+  text-align: center;
+  color: #fff;
+  background: #c42630 url('/images/hero-lowpoly.svg') center / cover no-repeat;
 }
 
-.heroLogo {
-  width: 120px;
-  height: auto;
-  margin-bottom: 1rem;
+[data-theme='dark'] .hero {
+  background-blend-mode: multiply;
+  background-color: #7a1a22;
 }
 
-.heroDescription {
+.headline {
+  margin: 0 0 1rem;
+  font-size: 3.6rem;
+  font-weight: 300;
+  line-height: 1.15;
+  color: #fff;
+}
+
+.script {
+  font-family: 'Caveat', cursive;
+  font-weight: 700;
+  font-size: 1.25em;
+  font-style: normal;
+  line-height: 1;
+}
+
+.subtitle {
+  max-width: 34rem;
+  margin: 0 auto 2.5rem;
   font-size: 1.2rem;
-  max-width: 600px;
-  margin: 1rem auto;
-  opacity: 0.9;
+  font-weight: 300;
+  line-height: 1.5;
 }
 
-.buttons {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 1.5rem;
+.install {
+  position: relative;
+  display: inline-block;
+  padding: 0.9rem 2.6rem;
+  border-radius: 999px;
+  background: var(--rvm-ink);
+  color: #fff;
+  font-weight: 500;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
-.quickInstall {
-  padding: 3rem 0;
-  background: var(--ifm-background-surface-color);
+.install:hover {
+  color: #fff;
+  text-decoration: none;
+  background: #1c2129;
+}
+
+.install::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -7px;
+  margin-left: -8px;
+  border: 8px solid transparent;
+  border-bottom: 0;
+  border-top-color: var(--rvm-ink);
+}
+
+.what {
+  padding: 4rem 1rem 2rem;
+  text-align: center;
+}
+
+.what h2 {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.lead {
+  max-width: 46rem;
+  margin: 0 auto 3rem;
+  font-weight: 300;
+  line-height: 1.7;
 }
 
 .features {
-  padding: 3rem 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 62rem;
+  margin: 0 auto;
 }
 
-.featureCard {
-  padding: 1.5rem;
-  text-align: center;
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 7.5rem;
+  height: 7.5rem;
+  margin: 0 auto 1.2rem;
+  border-radius: 50%;
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-color-emphasis-600);
+}
+
+.icon svg {
+  width: 3.4rem;
+  height: 3.4rem;
+}
+
+.feature h3 {
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+}
+
+.feature p {
+  margin: 0 auto;
+  max-width: 17rem;
+  font-weight: 300;
+}
+
+.quickInstall {
+  padding: 3rem 1rem 1rem;
 }
 
 .community {
-  padding: 3rem 0;
+  padding: 2rem 1rem 4rem;
   text-align: center;
-  background: var(--ifm-background-surface-color);
+}
+
+@media (max-width: 996px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 0;
+    padding: 8rem 1rem 4rem;
+  }
+
+  .headline {
+    font-size: 2.4rem;
+  }
+
+  .subtitle {
+    font-size: 1.05rem;
+  }
 }
