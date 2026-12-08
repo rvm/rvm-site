@@ -1,0 +1,298 @@
+[
+  {
+    "from": "/authors/havenwood",
+    "to": "/blog/authors/havenwood"
+  },
+  {
+    "from": "/authors/havenwood/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/authors/mpapis",
+    "to": "/blog/authors/mpapis"
+  },
+  {
+    "from": "/authors/mpapis/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/authors/nickjj",
+    "to": "/blog/authors/nickjj"
+  },
+  {
+    "from": "/authors/nickjj/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/authors/pkuczynski",
+    "to": "/blog/authors/pkuczynski"
+  },
+  {
+    "from": "/authors/pkuczynski/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/blog/2014/09/rvm-1-25-32",
+    "to": "/blog/rvm-1-25-32"
+  },
+  {
+    "from": "/blog/2014/09/rvm-ansible-1-2-0",
+    "to": "/blog/rvm-ansible-1-2-0"
+  },
+  {
+    "from": "/blog/2014/09/rvm-blog",
+    "to": "/blog/rvm-blog"
+  },
+  {
+    "from": "/blog/2014/10/rvm-1-25-33",
+    "to": "/blog/rvm-1-25-33"
+  },
+  {
+    "from": "/blog/2014/10/rvm-1-25-34",
+    "to": "/blog/rvm-1-25-34"
+  },
+  {
+    "from": "/blog/2014/10/rvm-ansible-1-3-0",
+    "to": "/blog/rvm-ansible-1-3-0"
+  },
+  {
+    "from": "/blog/2014/10/rvm-ansible-1-3-1",
+    "to": "/blog/rvm-ansible-1-3-1"
+  },
+  {
+    "from": "/blog/2014/11/rvm-1-26-1",
+    "to": "/blog/rvm-1-26-1"
+  },
+  {
+    "from": "/blog/2014/11/rvm-1-26-2",
+    "to": "/blog/rvm-1-26-2"
+  },
+  {
+    "from": "/blog/2014/11/rvm-1-26-3",
+    "to": "/blog/rvm-1-26-3"
+  },
+  {
+    "from": "/blog/2014/11/rvm-ansible-1-3-2",
+    "to": "/blog/rvm-ansible-1-3-2"
+  },
+  {
+    "from": "/blog/2014/11/rvm-ansible-1-3-3",
+    "to": "/blog/rvm-ansible-1-3-3"
+  },
+  {
+    "from": "/blog/2014/12/rvm-1-26-4",
+    "to": "/blog/rvm-1-26-4"
+  },
+  {
+    "from": "/blog/2014/12/rvm-1-26-5",
+    "to": "/blog/rvm-1-26-5"
+  },
+  {
+    "from": "/blog/2014/12/rvm-1-26-6",
+    "to": "/blog/rvm-1-26-6"
+  },
+  {
+    "from": "/blog/2014/12/rvm-1-26-7",
+    "to": "/blog/rvm-1-26-7"
+  },
+  {
+    "from": "/blog/2014/12/rvm-ansible-1-3-4",
+    "to": "/blog/rvm-ansible-1-3-4"
+  },
+  {
+    "from": "/blog/2015/01/rvm-1-26-9",
+    "to": "/blog/rvm-1-26-9"
+  },
+  {
+    "from": "/blog/2015/02/maintainers-needed-for-rvm1",
+    "to": "/blog/maintainers-needed-for-rvm1"
+  },
+  {
+    "from": "/blog/2015/02/rvm-1-26-10",
+    "to": "/blog/rvm-1-26-10"
+  },
+  {
+    "from": "/blog/2015/03/rvm-1-26-11",
+    "to": "/blog/rvm-1-26-11"
+  },
+  {
+    "from": "/blog/2016/03/rvm-1-27-0",
+    "to": "/blog/rvm-1-27-0"
+  },
+  {
+    "from": "/blog/2016/03/rvm1-ansible-needs-a-new-maintainer",
+    "to": "/blog/rvm1-ansible-needs-a-new-maintainer"
+  },
+  {
+    "from": "/blog/2016/12/rvm-1-28-0",
+    "to": "/blog/rvm-1-28-0"
+  },
+  {
+    "from": "/blog/2017/02/rvm-1-29-0",
+    "to": "/blog/rvm-1-29-0"
+  },
+  {
+    "from": "/blog/2017/02/rvm-1-29-1",
+    "to": "/blog/rvm-1-29-1"
+  },
+  {
+    "from": "/blog/2017/03/toptal-grant",
+    "to": "/blog/toptal-grant"
+  },
+  {
+    "from": "/blog/2017/04/timely",
+    "to": "/blog/timely"
+  },
+  {
+    "from": "/blog/2018/12/rvm-1-29-5",
+    "to": "/blog/rvm-1-29-5"
+  },
+  {
+    "from": "/blog/2018/12/rvm-1-29-6",
+    "to": "/blog/rvm-1-29-6"
+  },
+  {
+    "from": "/blog/2019/01/rvm-1-29-7",
+    "to": "/blog/rvm-1-29-7"
+  },
+  {
+    "from": "/blog/2019/05/rvm-1-29-8",
+    "to": "/blog/rvm-1-29-8"
+  },
+  {
+    "from": "/blog/2019/07/rvm-1-29-9",
+    "to": "/blog/rvm-1-29-9"
+  },
+  {
+    "from": "/blog/2020/03/rvm-1-29-10",
+    "to": "/blog/rvm-1-29-10"
+  },
+  {
+    "from": "/blog/2020/12/rvm-1-29-11",
+    "to": "/blog/rvm-1-29-11"
+  },
+  {
+    "from": "/blog/2021/01/rvm-1-29-12",
+    "to": "/blog/rvm-1-29-12"
+  },
+  {
+    "from": "/tags/funding",
+    "to": "/blog/tags/funding"
+  },
+  {
+    "from": "/tags/funding/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/tags/news",
+    "to": "/blog/tags/news"
+  },
+  {
+    "from": "/tags/news/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/tags/releases",
+    "to": "/blog/tags/releases"
+  },
+  {
+    "from": "/tags/releases/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/tags/rvm1-ansible",
+    "to": "/blog/tags/rvm1-ansible"
+  },
+  {
+    "from": "/tags/rvm1-ansible/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/tags/rvm1",
+    "to": "/blog/tags/rvm1"
+  },
+  {
+    "from": "/tags/rvm1/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/tags/rvm2",
+    "to": "/blog/tags/rvm2"
+  },
+  {
+    "from": "/tags/rvm2/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/tags/site",
+    "to": "/blog/tags/site"
+  },
+  {
+    "from": "/tags/site/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/tags/sponsorship",
+    "to": "/blog/tags/sponsorship"
+  },
+  {
+    "from": "/tags/sponsorship/feed.xml",
+    "to": "/blog/atom.xml"
+  },
+  {
+    "from": "/integration/capistrano",
+    "to": "/deployment/capistrano"
+  },
+  {
+    "from": "/integration/chef",
+    "to": "/deployment/chef"
+  },
+  {
+    "from": "/integration/cron",
+    "to": "/deployment/cron"
+  },
+  {
+    "from": "/integration/god",
+    "to": "/deployment/god"
+  },
+  {
+    "from": "/integration/passenger",
+    "to": "/deployment/passenger"
+  },
+  {
+    "from": "/integration/passenger3",
+    "to": "/deployment/passenger3"
+  },
+  {
+    "from": "/deployment/init-d",
+    "to": "/integration/init-d"
+  },
+  {
+    "from": "/gemsets/clear",
+    "to": "/gemsets/using"
+  },
+  {
+    "from": "/help",
+    "to": "/support"
+  },
+  {
+    "from": "/packages/autoconf",
+    "to": "/packages"
+  },
+  {
+    "from": "/packages/iconv",
+    "to": "/packages"
+  },
+  {
+    "from": "/packages/openssl",
+    "to": "/packages"
+  },
+  {
+    "from": "/packages/readline",
+    "to": "/packages"
+  },
+  {
+    "from": "/packages/zlib",
+    "to": "/packages"
+  }
+]

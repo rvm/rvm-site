@@ -1,0 +1,69 @@
+@import '@fontsource/ubuntu/latin-300.css';
+@import '@fontsource/ubuntu/latin-400.css';
+@import '@fontsource/ubuntu/latin-500.css';
+@import '@fontsource/ubuntu/latin-700.css';
+@import '@fontsource/caveat/latin-700.css';
+
+:root {
+  --ifm-color-primary: #cc342d;
+  --ifm-color-primary-dark: #b72f29;
+  --ifm-color-primary-darker: #ad2c27;
+  --ifm-color-primary-darkest: #8e2420;
+  --ifm-color-primary-light: #d44942;
+  --ifm-color-primary-lighter: #d7534d;
+  --ifm-color-primary-lightest: #df716c;
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base: 'Ubuntu', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: 'Ubuntu', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --rvm-ink: #272e38;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #e05650;
+  --ifm-color-primary-dark: #dc3d36;
+  --ifm-color-primary-darker: #d63530;
+  --ifm-color-primary-darkest: #b52822;
+  --ifm-color-primary-light: #e46f6a;
+  --ifm-color-primary-lighter: #e67b76;
+  --ifm-color-primary-lightest: #ec9e9b;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+.navbar__logo img {
+  height: 1.6rem;
+}
+
+body.rvm-home .navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+body.rvm-home .navbar:not(.navbar-sidebar--show) .navbar__title,
+body.rvm-home .navbar:not(.navbar-sidebar--show) .navbar__link,
+body.rvm-home .navbar:not(.navbar-sidebar--show) .navbar__toggle,
+body.rvm-home .navbar:not(.navbar-sidebar--show) .clean-btn {
+  color: #fff;
+}
+
+body.rvm-home .navbar__link:hover,
+body.rvm-home .navbar__link--active {
+  color: #fff;
+  opacity: 0.8;
+}
+
+body.rvm-home .navbar:not(.navbar-sidebar--show) .navbar__logo img {
+  filter: brightness(0) invert(1);
+}
+
+body.rvm-home .navbar-sidebar {
+  background: var(--ifm-navbar-background-color);
+}
+
+body.rvm-home .navbar-sidebar .navbar__link {
+  color: var(--ifm-navbar-link-color);
+}
